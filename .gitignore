@@ -1,0 +1,32 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset files
+data/
+datasets/
+mnist_test_seq.npy
+
+# Model checkpoints and weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.weights
+
+# Temporary and generated files
+.cache/
+cache/
+*.log
+.DS_Store
+Thumbs.db
